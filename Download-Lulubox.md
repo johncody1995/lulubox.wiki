@@ -4,14 +4,14 @@ Welcome to the lulubox wiki!
  
 ## Have you heard of Download Lulubox? Let us see what it is.
  
-**Download Lulubox** is the application will make your gaming experience unforgettable. Remember how you get annoyed when a sudden ad pops out while you play? And all the games you uninstalled because you couldn’t get free coins or level upgrades without paying? But now you don’t have to worry. This amazing lulubox application will solve all your problems easily. You can get this application without a single payment. If you are interested keep reading
+**Download Lulubox** is the application will make your gaming experience unforgettable. Remember how you get annoyed when a sudden ad pops out while you play? And all the games you uninstalled because you couldn’t get free coins or level upgrades without paying? But now you don’t have to worry. This amazing lulubox application will solve all your problems easily. You can get this application without a single payment. If you are interested keep reading We will explain to you more information about the features, advantages, how this app works and much more. Scroll down.
+
  ![lulubox download](https://www.luluboxapk.com/img/lulubox-apk.jpg)
-We will explain to you more information about the features, advantages, how this app works and much more. Scroll down.
- 
+
  
 ## How does this Download Lulubox work?
 
-_Download Lulubox_ application will solve so many problems when you play mobile games. This is a small application which will remove all the barriers. You simply have to install the apk to your mobile and open the application. Then select the gaming app you need to play via the lulubox app. Then you will feel the difference. No ads, easy upgrades, free unlimited coins will be offered to you by this application.
+[Download Lulubox](https://www.luluboxapk.com/) application will solve so many problems when you play mobile games. This is a small application which will remove all the barriers. You simply have to install the apk to your mobile and open the application. Then select the gaming app you need to play via the lulubox app. Then you will feel the difference. No ads, easy upgrades, free unlimited coins will be offered to you by this application.
  
 ## Features offered to you by Download Lulubox
  
